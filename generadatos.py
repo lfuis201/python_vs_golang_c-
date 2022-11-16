@@ -1,5 +1,7 @@
 import numpy as np
 
+import utils.transport
+import utils.session
 def creardatos():
     for i in range(0,5):
         
